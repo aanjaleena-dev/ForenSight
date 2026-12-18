@@ -1,0 +1,7 @@
+Flask
+Pillow
+ExifRead
+ReportLab
+python-dotenv
+python-magic-bin
+pytest
