@@ -1,0 +1,314 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard | ForenSight{% endblock %}
+
+{% block content %}
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">F</div>
+
+            <div>
+                <h2>ForenSight</h2>
+                <span>Digital Forensics</span>
+            </div>
+        </div>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="navigation">
+
+            <a href="#overview" class="nav-item active">
+                <span>◈</span>
+                Overview
+            </a>
+
+            <a href="#new-analysis" class="nav-item">
+                <span>＋</span>
+                New Analysis
+            </a>
+
+            <a href="#comparison" class="nav-item">
+                <span>⇄</span>
+                Hash Comparison
+            </a>
+
+            <a href="#evidence" class="nav-item">
+                <span>▤</span>
+                Evidence Registry
+            </a>
+
+            <a href="#history" class="nav-item">
+                <span>◷</span>
+                Analysis History
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="security-status">
+                <div class="status-dot"></div>
+
+                <div>
+                    <strong>System Status</strong>
+                    <span>Application interface active</span>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                ForenSight v1.0<br>
+                Educational Forensics Platform
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content" id="overview">
+
+        <header class="topbar">
+
+            <div>
+                <p class="breadcrumb">Workspace / Overview</p>
+                <h1>Dashboard</h1>
+            </div>
+
+            <div class="topbar-right">
+                <span class="system-badge">
+                    ● System Online
+                </span>
+
+                <div class="profile-avatar">FS</div>
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME SECTION -->
+
+        <section class="welcome-section">
+
+            <div>
+                <p class="eyebrow">DIGITAL FORENSICS WORKSPACE</p>
+
+                <h2>Welcome to <span>ForenSight.</span></h2>
+
+                <p>
+                    Analyse digital evidence, inspect file metadata
+                    and examine file integrity from one workspace.
+                </p>
+            </div>
+
+            <div class="welcome-decoration">
+                <div class="orb"></div>
+                <div class="orb-ring"></div>
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Analysis Overview</h2>
+                    <p>Your investigation activity at a glance.</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Evidence</span>
+                        <span class="stat-icon blue">▤</span>
+                    </div>
+
+                    <h3>—</h3>
+                    <p>Registered evidence records</p>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Files Analysed</span>
+                        <span class="stat-icon purple">⌕</span>
+                    </div>
+
+                    <h3>—</h3>
+                    <p>Completed file analyses</p>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Integrity Checks</span>
+                        <span class="stat-icon green">✓</span>
+                    </div>
+
+                    <h3>—</h3>
+                    <p>Recorded hash comparisons</p>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Extension Mismatches</span>
+                        <span class="stat-icon orange">!</span>
+                    </div>
+
+                    <h3>—</h3>
+                    <p>Files flagged for review</p>
+                </div>
+
+            </div>
+
+            <p class="data-notice">
+                Statistics will appear here once the analysis and
+                database modules are connected.
+            </p>
+
+        </section>
+
+
+        <!-- QUICK ACTIONS -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Quick Actions</h2>
+                    <p>Choose what you want to investigate.</p>
+                </div>
+            </div>
+
+
+            <div class="actions-grid">
+
+                <div class="action-card" id="new-analysis">
+
+                    <div class="action-icon blue">↑</div>
+
+                    <h3>New File Analysis</h3>
+
+                    <p>
+                        Start examining a digital file and
+                        extract its forensic properties.
+                    </p>
+
+                    <span class="action-label">Upload workflow coming next →</span>
+
+                </div>
+
+
+                <div class="action-card" id="comparison">
+
+                    <div class="action-icon purple">⇄</div>
+
+                    <h3>Hash Comparison</h3>
+
+                    <p>
+                        Compare file hashes to examine whether
+                        two files contain identical bytes.
+                    </p>
+
+                    <span class="action-label">Comparison module →</span>
+
+                </div>
+
+
+                <div class="action-card" id="evidence">
+
+                    <div class="action-icon green">▤</div>
+
+                    <h3>Evidence Registry</h3>
+
+                    <p>
+                        View and manage registered digital
+                        evidence records.
+                    </p>
+
+                    <span class="action-label">Evidence module →</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECENT ACTIVITY -->
+
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Evidence</h2>
+                    <p>Recently registered investigation records.</p>
+                </div>
+
+                <a href="#history" class="view-all">View History →</a>
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>EVIDENCE ID</th>
+                            <th>FILE NAME</th>
+                            <th>FILE TYPE</th>
+                            <th>SHA-256</th>
+                            <th>STATUS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td colspan="5" class="empty-state">
+                                <div class="empty-icon">▤</div>
+
+                                <strong>No evidence records yet</strong>
+
+                                <p>
+                                    Your registered evidence will
+                                    appear here after analysis.
+                                </p>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="main-footer">
+            <span>© 2026 ForenSight</span>
+            <span>Preliminary Digital Forensic Analysis Platform</span>
+        </footer>
+
+    </main>
+
+</div>
+
+{% endblock %}
